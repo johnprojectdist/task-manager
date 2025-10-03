@@ -1,0 +1,45 @@
+PROJECT SYNOPSIS
+Topic:
+A robust web-based platform designed to simplify task organization, collaboration, and tracking for teams of any size, empowering teams to stay coordinated, meet deadlines efficiently, and boost overall productivity through seamless task management.
+Frontend:
+HTML, CSS, JavaScript, Bootstrap
+Backend:
+PHP, MySQL
+---
+Abstract:
+The proposed project is a comprehensive web-based Task Manager application designed to enhance collaboration, productivity, and task visibility within teams. The system is designed to facilitate seamless project management by allowing team managers to assign, schedule, and monitor tasks across various projects, while team members can view, update, and complete their respective tasks. The platform leverages a classic LAMP stack—PHP and MySQL for backend processing and data storage, coupled with HTML, CSS, and JavaScript for an interactive and responsive frontend interface.
+The application emphasizes modularity, ease of use, and performance tracking. Core functionalities include user authentication, role-based access control, task lifecycle management, and integrated calendar views. It also provides a performance evaluation mechanism using quantifiable metrics such as task completion rate, timeliness, and manager feedback, resulting in a Task Performance Score (TPS). Scalability is a key consideration, with the architecture supporting future extensions such as real-time collaboration, external calendar integrations, and file management features.
+This task manager system is ideal for small to mid-sized teams and is designed to support collaborative work environments, project transparency,
+and accountability. The application ensures a balance between functional depth and technical simplicity, making it a practical and extensible solution for modern task and project management needs.
+---
+Modules:
+1. User & Authentication Module
+ User registration and login
+ Session management
+ Role-based access (Admin/Member)
+2. Team and Workspace Management
+ Create and manage teams
+Invite users to workspaces
+Manage permissions within the team
+3. Project Management Module
+ Create projects with names, descriptions, and timelines, with password protection
+ Assign users to specific projects
+4. Task Management Module
+ Create, update, and delete tasks
+ Assign tasks to users
+ Set task deadlines
+ Mark tasks as completed
+5. Performance Evaluation Module
+ Track task completion rates
+ Evaluate timeliness and feedback scores
+ Calculate Task Performance Score (TPS)
+6. Notification System
+In-app notifications for task updates
+ Email notifications for task assignments and deadlines
+7. Reporting & Dashboard Module
+ Display task statistics and user productivity
+Visual reports with Chart.js (optional)
+8. File Management Module (Optional/Future Scope)
+ Upload and attach files to tasks
+ Secure file storage and download capability
+—--------------------
